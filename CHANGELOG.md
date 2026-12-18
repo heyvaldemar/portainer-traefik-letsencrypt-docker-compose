@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.7.23] - 2026-12-18
+
 ### Security
 
 - **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:941d9c397e4e…` to `sha256:a1e9a176df27…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -328,7 +332,8 @@ v1.2.0.
   requires the Portainer API to answer with its version through Traefik.
 - `.env.example` with generation commands; `.env` gitignored.
 
-[Unreleased]: https://github.com/heyvaldemar/portainer-traefik-letsencrypt-docker-compose/compare/v1.7.22...HEAD
+[Unreleased]: https://github.com/heyvaldemar/portainer-traefik-letsencrypt-docker-compose/compare/v1.7.23...HEAD
+[1.7.23]: https://github.com/heyvaldemar/portainer-traefik-letsencrypt-docker-compose/compare/v1.7.22...v1.7.23
 [1.7.22]: https://github.com/heyvaldemar/portainer-traefik-letsencrypt-docker-compose/compare/v1.7.21...v1.7.22
 [1.7.21]: https://github.com/heyvaldemar/portainer-traefik-letsencrypt-docker-compose/compare/v1.7.20...v1.7.21
 [1.7.20]: https://github.com/heyvaldemar/portainer-traefik-letsencrypt-docker-compose/compare/v1.7.19...v1.7.20
